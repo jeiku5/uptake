@@ -1,8 +1,8 @@
-<img src="screenshots/banner.png" alt="Uptake: Peptide & Diet Tracker">
+<img src="screenshots/banner.png" alt="Uptake">
 
-# Uptake: Peptide & Diet Tracker
+# Uptake: Health & Diet Tracker
 
-A private tracker for food, macros, supplements, injections and daily routines. One codebase ships as an Android app and a desktop app for Windows and Linux. Everything stays on the device: no account, no cloud, no ads, no tracking.
+A privacy-first tracker for food, macros, supplements, medications and daily routines. One codebase ships as an Android app and a desktop app for Windows and Linux. Everything stays on the device: no account, no cloud, no ads, no tracking.
 
 **Status:** live on the [Microsoft Store](https://apps.microsoft.com/detail/9PG60TF5P0MQ); Google Play release in progress.
 
