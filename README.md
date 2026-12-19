@@ -10,7 +10,7 @@ A privacy-first tracker for food, macros, supplements, medications and daily rou
 
 <p>
   <img src="screenshots/01-today.png" width="200">
-  <img src="screenshots/02-peptide.png" width="200">
+  <img src="screenshots/05-plan.png" width="200">
   <img src="screenshots/03-macros.png" width="200">
   <img src="screenshots/04-week.png" width="200">
 </p>
